@@ -4,64 +4,369 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width,initial-scale=1">
     <title>John Chizaso Nkhata | ICT Professional & Software Developer</title>
-    <meta name="description" content="John Chizaso Nkhata - ICT Professional, ASP.NET Core Developer, Python and CCNA certified, Malawi. Developer of kumudzikuwale.com and KKRMS.">
+    <meta name="description"
+          content="John Chizaso Nkhata - ICT Professional, ASP.NET Core Developer, Python and CCNA certified, Malawi. Developer of kumudzikuwale.com and KKRMS.">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;1,400&display=swap"
+          rel="stylesheet">
     <style>
-        *{margin:0;padding:0;box-sizing:border-box;font-family:'Josefin Sans',sans-serif}
-        html{scroll-behavior:smooth;scroll-padding-top:90px}
-        body{background:radial-gradient(circle at top right,#2a2400,#050505 55%);color:#f9fafb;line-height:1.55;padding-top:65px}
-        a{text-decoration:none;color:inherit}
-        nav{position:fixed;top:14px;left:50%;transform:translateX(-50%);width:min(1000px,94%);background:rgba(17,17,17,.78);backdrop-filter:blur(16px);border:1px solid rgba(255,212,0,.25);border-radius:50px;padding:8px 14px;display:flex;justify-content:center;z-index:100;box-shadow:0 15px 35px rgba(0,0,0,.45)}
-        nav div{display:flex;gap:4px;flex-wrap:wrap;justify-content:center}
-        nav div a{padding:8px 14px;border-radius:30px;font-size:14px;font-weight:600;transition:.3s}
-        nav div a:hover{background:#FFD400;color:#111}
-        .wrap{max-width:1100px;margin:auto;padding:28px 5%}
-        .hero{display:grid;grid-template-columns:1.4fr .7fr;gap:35px;align-items:center;padding-top:35px;padding-bottom:15px}
-        @media(max-width:750px){.hero{grid-template-columns:1fr}.photo{max-width:320px;margin:auto}nav div a{padding:6px 9px;font-size:12px}h1{font-size:36px!important}.two{grid-template-columns:1fr!important}}
-        h1{font-size:48px;line-height:1.1}h1 span{color:#FFD400}
-        h2{font-size:26px;margin-bottom:6px;display:inline-block}
-        h2:after{content:"";display:block;width:50px;height:4px;background:#FFD400;border-radius:10px;margin-top:6px}
-        .sub{color:#d1d5db;margin:10px 0 16px;font-size:15px}
-        .btn{background:#FFD400;color:#111;padding:11px 22px;border-radius:30px;font-weight:700;display:inline-block;margin:16px 8px 0 0;transition:.3s}
-        .btn2{border:1px solid #FFD400;color:#FFD400;padding:11px 22px;border-radius:30px;font-weight:700;display:inline-block;margin-top:16px;transition:.3s}
-        .btn:hover,.btn2:hover{transform:translateY(-3px);box-shadow:0 10px 25px rgba(255,212,0,.35)}
-        .photo{width:100%;border-radius:38% 62% 55% 45%/45% 40% 60% 55%;aspect-ratio:4/5;object-fit:cover;object-position:top;filter:brightness(1.12) contrast(1.05);border:4px solid #FFD400;box-shadow:0 25px 50px rgba(0,0,0,.6);animation:float 5s ease-in-out infinite,fadeUp 1s ease both}
-        .hero>div{animation:fadeUp 1s ease both}
-        @keyframes float{0%,100%{translate:0 0}50%{translate:0 -10px}}
-        @keyframes fadeUp{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
-        .stats{display:flex;gap:22px;flex-wrap:wrap;margin-top:24px}
-        .stats div{font-size:13px;color:#d1d5db}.stats b{font-size:26px;color:#FFD400;display:block}
-        .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
-        .two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
-        .card{background:#111;border:1px solid #262626;border-radius:18px;padding:18px;transition:.35s}
-        .card:hover{transform:translateY(-6px);border-color:#FFD400}
-        .card h3{color:#FFD400;margin-bottom:6px;font-size:17px}
-        .card p,.card li{color:#e5e7eb;font-size:14px}
-        ul{padding-left:17px}
-        .tag{display:inline-block;background:#1f1f1f;padding:6px 12px;border-radius:20px;margin:4px;font-size:13px;transition:.3s}
-        .tag:hover{background:#FFD400;color:#111}
-        .badge{display:inline-block;background:#1f1f1f;color:#FFD400;padding:6px 13px;border-radius:20px;font-size:12px;font-weight:700;animation:pulse 2s infinite}
-        @keyframes pulse{0%,100%{opacity:1}50%{opacity:.65}}
-        .reveal{opacity:0;transform:translateY(28px);transition:all .7s ease}
-        .reveal.show{opacity:1;transform:translateY(0)}
-        footer{text-align:center;padding:20px;color:#9ca3af;background:#000;font-size:14px}
-        #topBtn{position:fixed;bottom:22px;right:22px;width:52px;height:52px;border:none;border-radius:50%;background:#FFD400;color:#111;font-size:24px;font-weight:900;cursor:pointer;box-shadow:0 10px 25px rgba(255,212,0,.45);z-index:999;opacity:0;pointer-events:none;transform:translateY(15px);transition:.35s}
-        #topBtn.show{opacity:1;pointer-events:auto;transform:translateY(0)}
-        #topBtn:hover{transform:translateY(-4px);background:#fff}
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Josefin Sans', sans-serif
+        }
+
+        html {
+            scroll-behavior: smooth;
+            scroll-padding-top: 90px
+        }
+
+        body {
+            background: radial-gradient(circle at top right, #2a2400, #050505 55%);
+            color: #f9fafb;
+            line-height: 1.55;
+            padding-top: 65px
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit
+        }
+
+        nav {
+            position: fixed;
+            top: 14px;
+            left: 50%;
+            transform: translateX(-50%);
+            width: min(1000px, 94%);
+            background: rgba(17, 17, 17, .78);
+            backdrop-filter: blur(16px);
+            border: 1px solid rgba(255, 212, 0, .25);
+            border-radius: 50px;
+            padding: 8px 14px;
+            display: flex;
+            justify-content: center;
+            z-index: 100;
+            box-shadow: 0 15px 35px rgba(0, 0, 0, .45)
+        }
+
+        nav div {
+            display: flex;
+            gap: 4px;
+            flex-wrap: wrap;
+            justify-content: center
+        }
+
+        nav div a {
+            padding: 8px 14px;
+            border-radius: 30px;
+            font-size: 14px;
+            font-weight: 600;
+            transition: .3s
+        }
+
+        nav div a:hover {
+            background: #FFD400;
+            color: #111
+        }
+
+        .wrap {
+            max-width: 1100px;
+            margin: auto;
+            padding: 28px 5%
+        }
+
+        .hero {
+            display: grid;
+            grid-template-columns:1.4fr .7fr;
+            gap: 35px;
+            align-items: center;
+            padding-top: 35px;
+            padding-bottom: 15px
+        }
+
+        @media (max-width: 750px) {
+            .hero {
+                grid-template-columns:1fr
+            }
+
+            .photo {
+                max-width: 320px;
+                margin: auto
+            }
+
+            nav div a {
+                padding: 6px 9px;
+                font-size: 12px
+            }
+
+            h1 {
+                font-size: 36px !important
+            }
+
+            .two {
+                grid-template-columns:1fr !important
+            }
+        }
+
+        h1 {
+            font-size: 48px;
+            line-height: 1.1
+        }
+
+        h1 span {
+            color: #FFD400
+        }
+
+        h2 {
+            font-size: 26px;
+            margin-bottom: 6px;
+            display: inline-block
+        }
+
+        h2:after {
+            content: "";
+            display: block;
+            width: 50px;
+            height: 4px;
+            background: #FFD400;
+            border-radius: 10px;
+            margin-top: 6px
+        }
+
+        .sub {
+            color: #d1d5db;
+            margin: 10px 0 16px;
+            font-size: 15px
+        }
+
+        .btn {
+            background: #FFD400;
+            color: #111;
+            padding: 11px 22px;
+            border-radius: 30px;
+            font-weight: 700;
+            display: inline-block;
+            margin: 16px 8px 0 0;
+            transition: .3s
+        }
+
+        .btn2 {
+            border: 1px solid #FFD400;
+            color: #FFD400;
+            padding: 11px 22px;
+            border-radius: 30px;
+            font-weight: 700;
+            display: inline-block;
+            margin-top: 16px;
+            transition: .3s
+        }
+
+        .btn:hover, .btn2:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(255, 212, 0, .35)
+        }
+
+        .photo {
+            width: 100%;
+            border-radius: 38% 62% 55% 45%/45% 40% 60% 55%;
+            aspect-ratio: 4/5;
+            object-fit: cover;
+            object-position: top;
+            filter: brightness(1.12) contrast(1.05);
+            border: 4px solid #FFD400;
+            box-shadow: 0 25px 50px rgba(0, 0, 0, .6);
+            animation: float 5s ease-in-out infinite, fadeUp 1s ease both
+        }
+
+        .hero > div {
+            animation: fadeUp 1s ease both
+        }
+
+        @keyframes float {
+            0%, 100% {
+                translate: 0 0
+            }
+            50% {
+                translate: 0 -10px
+            }
+        }
+
+        @keyframes fadeUp {
+            from {
+                opacity: 0;
+                transform: translateY(25px)
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0)
+            }
+        }
+
+        .stats {
+            display: flex;
+            gap: 22px;
+            flex-wrap: wrap;
+            margin-top: 24px
+        }
+
+        .stats div {
+            font-size: 13px;
+            color: #d1d5db
+        }
+
+        .stats b {
+            font-size: 26px;
+            color: #FFD400;
+            display: block
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns:repeat(auto-fit, minmax(230px, 1fr));
+            gap: 14px
+        }
+
+        .two {
+            display: grid;
+            grid-template-columns:1fr 1fr;
+            gap: 14px
+        }
+
+        .card {
+            background: #111;
+            border: 1px solid #262626;
+            border-radius: 18px;
+            padding: 18px;
+            transition: .35s
+        }
+
+        .card:hover {
+            transform: translateY(-6px);
+            border-color: #FFD400
+        }
+
+        .card h3 {
+            color: #FFD400;
+            margin-bottom: 6px;
+            font-size: 17px
+        }
+
+        .card p, .card li {
+            color: #e5e7eb;
+            font-size: 14px
+        }
+
+        ul {
+            padding-left: 17px
+        }
+
+        .tag {
+            display: inline-block;
+            background: #1f1f1f;
+            padding: 6px 12px;
+            border-radius: 20px;
+            margin: 4px;
+            font-size: 13px;
+            transition: .3s
+        }
+
+        .tag:hover {
+            background: #FFD400;
+            color: #111
+        }
+
+        .badge {
+            display: inline-block;
+            background: #1f1f1f;
+            color: #FFD400;
+            padding: 6px 13px;
+            border-radius: 20px;
+            font-size: 12px;
+            font-weight: 700;
+            animation: pulse 2s infinite
+        }
+
+        @keyframes pulse {
+            0%, 100% {
+                opacity: 1
+            }
+            50% {
+                opacity: .65
+            }
+        }
+
+        .reveal {
+            opacity: 0;
+            transform: translateY(28px);
+            transition: all .7s ease
+        }
+
+        .reveal.show {
+            opacity: 1;
+            transform: translateY(0)
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            color: #9ca3af;
+            background: #000;
+            font-size: 14px
+        }
+
+        #topBtn {
+            position: fixed;
+            bottom: 22px;
+            right: 22px;
+            width: 52px;
+            height: 52px;
+            border: none;
+            border-radius: 50%;
+            background: #FFD400;
+            color: #111;
+            font-size: 24px;
+            font-weight: 900;
+            cursor: pointer;
+            box-shadow: 0 10px 25px rgba(255, 212, 0, .45);
+            z-index: 999;
+            opacity: 0;
+            pointer-events: none;
+            transform: translateY(15px);
+            transition: .35s
+        }
+
+        #topBtn.show {
+            opacity: 1;
+            pointer-events: auto;
+            transform: translateY(0)
+        }
+
+        #topBtn:hover {
+            transform: translateY(-4px);
+            background: #fff
+        }
     </style>
 </head>
 <body>
-<nav><div><a href="#about">About</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a href="#trainings">Trainings</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div></nav>
+<nav>
+    <div><a href="#about">About</a><a href="#skills">Skills</a><a href="#certifications">Certifications</a><a
+            href="#trainings">Trainings</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a
+            href="#contact">Contact</a></div>
+</nav>
 
 <section class="wrap hero">
     <div>
         <span class="badge">● Available for new opportunities</span>
         <p style="margin-top:14px;font-size:19px">Hi, I'm John 👋</p>
         <h1>John Chizaso <span>Nkhata</span></h1>
-        <p style="margin-top:14px;color:#e5e7eb">ICT Professional & Software Developer. I build and keep business systems running: 10+ years in IT infrastructure, networking, databases, and now ASP.NET Core web systems in Malawi.</p>
-        <a class="btn" href="#contact">Hire Me</a><a class="btn2" href="John_Chizaso_Nkhata_Curriculum_Vitea1.pdf" download>Download CV</a>
+        <p style="margin-top:14px;color:#e5e7eb">ICT Professional & Software Developer. I build and keep business
+            systems running: 10+ years in IT infrastructure, networking, databases, and now ASP.NET Core web systems in
+            Malawi.</p>
+        <a class="btn" href="#contact">Hire Me</a><a class="btn2" href="John_Chizaso_Nkhata_Curriculum_Vitea1.pdf"
+                                                     download>Download CV</a>
         <div class="stats">
             <div><b>10+</b>Years Experience</div>
             <div><b>8+</b>Operational Sites</div>
@@ -72,65 +377,156 @@
     <img class="photo" src="chiza.jpeg" alt="John Chizaso Nkhata">
 </section>
 
-<section class="wrap" id="about"><div class="two">
-    <div class="card"><h2>About Me</h2><p class="sub">ICT professional pursuing BSc Computer Science at DMI St. John the Baptist. Proven in software development, networks, virtualization, databases, data security, CCTV and user support across multiple sites. Currently modernising Kumudzi Kuwale operations from legacy ASPX to ASP.NET Core MVC.</p></div>
-    <div class="card"><h2>Education</h2><p class="sub">BSc Computer Science, DMI<br>Diploma in Computer Science, DMI, 2025<br>Diploma in IT, Amity / Chancellor College, 2012</p></div>
-</div></section>
+<section class="wrap" id="about">
+    <div class="two">
+        <div class="card"><h2>About Me</h2>
+            <p class="sub">ICT professional holds a B.Sc. Computer Science at DMI St. John the Baptist. Proven in
+                software development, networks, virtualization, databases, data security, CCTV and user support across
+                multiple sites. Currently modernising Kumudzi Kuwale operations from legacy ASPX to ASP.NET Core
+                MVC.</p></div>
+        <div class="card"><h2>Education</h2>
+            <p class="sub">BSc Computer Science, DMI<br>Diploma in Computer Science, DMI, 2025<br>Diploma in IT, Amity /
+                Chancellor College, 2012</p></div>
+    </div>
+</section>
 
 <section class="wrap" id="skills"><h2>Technical Skills</h2>
     <div class="grid" style="margin-top:14px">
-        <div class="card"><h3>💻 Software Development</h3><ul><li>C#, ASP.NET Core MVC, EF Core</li><li>Python, Java, PHP</li><li>HTML, CSS, Bootstrap, Chart.js</li><li>Git, GitHub, GitHub Pages</li><li>Unit Testing, System Security</li></ul></div>
-        <div class="card"><h3>🌐 Networking</h3><ul><li>CCNA Certified</li><li>LAN / WAN, VPN, Firewalls</li><li>Monitoring & Troubleshooting</li><li>CCTV Systems</li></ul></div>
-        <div class="card"><h3>🗄️ Systems & Databases</h3><ul><li>SQL Server, MySQL, Database Admin</li><li>Backup, Disaster Recovery</li><li>Virtualization</li><li>Role-Based Access, Reporting</li></ul></div>
-        <div class="card"><h3>🛠️ Support</h3><ul><li>Hardware & Software Support</li><li>User Training</li><li>Documentation & Reporting</li></ul></div>
+        <div class="card"><h3>💻 Software Development</h3>
+            <ul>
+                <li>C#, ASP.NET Core MVC, EF Core</li>
+                <li>Python, Java, PHP</li>
+                <li>Javascript</li>
+                <li>HTML, CSS, Bootstrap, Tailwind, Chart.js</li>
+                <li>Git, GitHub, GitHub Pages</li>
+                <li>Unit Testing, System Security</li>
+            </ul>
+        </div>
+        <div class="card"><h3>🌐 Networking</h3>
+            <ul>
+                <li>CCNA Certified</li>
+                <li>LAN / WAN, VPN, Firewalls</li>
+                <li>Monitoring & Troubleshooting</li>
+                <li>CCTV Systems</li>
+            </ul>
+        </div>
+        <div class="card"><h3>🗄️ Systems & Databases</h3>
+            <ul>
+                <li>SQL Server, MySQL, Database Admin</li>
+                <li>Backup, Disaster Recovery</li>
+                <li>Virtualization</li>
+                <li>Role-Based Access, Reporting</li>
+            </ul>
+        </div>
+        <div class="card"><h3>🛠️ Support</h3>
+            <ul>
+                <li>Hardware & Software Support</li>
+                <li>User Training</li>
+                <li>Documentation & Reporting</li>
+            </ul>
+        </div>
     </div>
-    <div style="margin-top:12px"><span class="tag">ASP.NET Core</span><span class="tag">Python Certified</span><span class="tag">CCNA Certified</span><span class="tag">SQL Server</span><span class="tag">Cybersecurity</span><span class="tag">Digital Marketing</span><span class="tag">Monitoring & Evaluation</span><span class="tag">Data Collection</span><span class="tag">Project Management</span></div>
+    <div style="margin-top:12px"><span class="tag">ASP.NET Core</span><span class="tag">Python Certified</span><span
+            class="tag">CCNA Certified</span><span class="tag">SQL Server</span><span
+            class="tag">Cybersecurity</span><span class="tag">Digital Marketing</span><span class="tag">Monitoring & Evaluation</span><span
+            class="tag">Data Collection</span><span class="tag">Project Management</span></div>
 </section>
 
 <section class="wrap" id="certifications"><h2>Certifications</h2>
     <div class="two" style="margin-top:14px">
-        <div class="card"><span class="badge">CERTIFIED</span><h3 style="margin-top:10px">🐍 Python Programming</h3><p>Python programming, scripting, automation and data handling.</p><span class="tag">Python</span><span class="tag">Scripting</span><span class="tag">Automation</span></div>
-        <div class="card"><span class="badge">CERTIFIED</span><h3 style="margin-top:10px">🌐 CCNA - Cisco Certified Network Associate</h3><p>Networking fundamentals, LAN/WAN, routing, switching, VPN, network security and troubleshooting.</p><span class="tag">CCNA</span><span class="tag">Networking</span><span class="tag">Routing & Switching</span></div>
-    </div></section>
+        <div class="card"><span class="badge">CERTIFIED</span>
+            <h3 style="margin-top:10px">🐍 Python Programming</h3>
+            <p>Python programming, scripting, automation and data handling.</p><span class="tag">Python</span><span
+                    class="tag">Scripting</span><span class="tag">Automation</span></div>
+        <div class="card"><span class="badge">CERTIFIED</span>
+            <h3 style="margin-top:10px">🌐 CCNA - Cisco Certified Network Associate</h3>
+            <p>Networking fundamentals, LAN/WAN, routing, switching, VPN, network security and troubleshooting.</p><span
+                    class="tag">CCNA</span><span class="tag">Networking</span><span
+                    class="tag">Routing & Switching</span></div>
+    </div>
+</section>
 
 <section class="wrap" id="trainings"><h2>Trainings Obtained</h2>
     <div class="two" style="margin-top:14px">
-        <div class="card"><span class="badge">TRAINING</span><h3 style="margin-top:10px">📋 Data Collection & Survey Designing</h3><p>Designing surveys and data collection tools, field data collection, data quality checks, cleaning and analysis for reporting.</p><span class="tag">Data Collection</span><span class="tag">Survey Design</span><span class="tag">Data Quality</span></div>
-        <div class="card"><span class="badge">TRAINING</span><h3 style="margin-top:10px">📊 Project Management, Monitoring and Evaluation</h3><p>Project planning and management, monitoring progress, evaluating results, indicators, reporting and lessons learned.</p><span class="tag">Project Management</span><span class="tag">Monitoring</span><span class="tag">Evaluation</span><span class="tag">M&E</span></div>
-    </div></section>
+        <div class="card"><span class="badge">TRAINING</span>
+            <h3 style="margin-top:10px">📋 Data Collection & Survey Designing</h3>
+            <p>Designing surveys and data collection tools, field data collection, data quality checks, cleaning and
+                analysis for reporting.</p><span class="tag">Data Collection</span><span
+                    class="tag">Survey Design</span><span class="tag">Data Quality</span></div>
+        <div class="card"><span class="badge">TRAINING</span>
+            <h3 style="margin-top:10px">📊 Project Management, Monitoring and Evaluation</h3>
+            <p>Project planning and management, monitoring progress, evaluating results, indicators, reporting and
+                lessons learned.</p><span class="tag">Project Management</span><span class="tag">Monitoring</span><span
+                    class="tag">Evaluation</span><span class="tag">M&E</span></div>
+    </div>
+</section>
 
 <section class="wrap" id="experience"><h2>Experience</h2>
     <div class="two" style="margin-top:14px">
-        <div class="card"><span class="badge">CURRENT • 2026</span><h3 style="margin-top:10px">ICT / Systems Developer, Kumudzi Kuwale Ltd</h3><p style="color:#FFD400;font-size:14px">Nkhotakota, Malawi</p><p>Building KKRMS and official website kumudzikuwale.com. KKRMS: Requisitions, Allowances, Loans, Leave, Procurement, Projects, Reports & Analytics. Modernised legacy forms to ASP.NET Core MVC with role-based access, print / Excel / Word / CSV reports.</p></div>
-        <div class="card"><h3>IT Officer, AHL Group Plc</h3><p style="color:#FFD400;font-size:14px">Lilongwe • May 2019 - April 2025</p><p>Network, VPN, firewall, CCTV, database backup, disaster recovery, virtualization and user training.</p></div>
-        <div class="card"><h3>IT Officer, Malawi Leaf</h3><p style="color:#FFD400;font-size:14px">April 2013 - May 2019</p><p>Tobacco Tracking System, ICT deployment in Chinkhoma, Lilongwe, Limbe and Mzuzu, mail servers and training.</p></div>
-    </div></section>
+        <div class="card"><span class="badge">CURRENT • 2026</span>
+            <h3 style="margin-top:10px">ICT / Systems Developer, Kumudzi Kuwale Ltd</h3>
+            <p style="color:#FFD400;font-size:14px">Nkhotakota, Malawi</p>
+            <p>Building KKRMS and official website kumudzikuwale.com. KKRMS: Requisitions, Allowances, Loans, Leave,
+                Procurement, Projects, Reports & Analytics. Modernised legacy forms to ASP.NET Core MVC with role-based
+                access, print / Excel / Word / CSV reports.</p></div>
+        <div class="card"><h3>IT Officer, AHL Group Plc</h3>
+            <p style="color:#FFD400;font-size:14px">Lilongwe • May 2019 - April 2025</p>
+            <p>Network, VPN, firewall, CCTV, database backup, disaster recovery, virtualization and user training.</p>
+        </div>
+        <div class="card"><h3>IT Officer, Malawi Leaf</h3>
+            <p style="color:#FFD400;font-size:14px">April 2013 - May 2019</p>
+            <p>Tobacco Tracking System, ICT deployment in Chinkhoma, Lilongwe, Limbe and Mzuzu, mail servers and
+                training.</p></div>
+    </div>
+</section>
 
 <section class="wrap" id="projects"><h2>Recent Projects</h2>
     <div class="two" style="margin-top:14px">
-        <div class="card"><span class="badge">FEATURED • 2026</span><h3 style="margin-top:10px">KKRMS - Kumudzi Kuwale Management System</h3><p>Full business system: Requisitions, Allowances, Loans, Leave, Approvals, Procurement, Suppliers, Inventory, Projects Register, Project Position, Reports & Analytics with charts, print / PDF / Excel / Word / CSV export, role-based sidebar.</p><span class="tag">ASP.NET Core MVC</span><span class="tag">C#</span><span class="tag">SQL Server</span><span class="tag">EF Core</span><span class="tag">Bootstrap</span><span class="tag">Chart.js</span></div>
-        <div class="card"><span class="badge">● LIVE • kumudzikuwale.com</span><h3 style="margin-top:10px">Kumudzi Kuwale Website</h3><p>Official solar company website for Kumudzi Kuwale Ltd, Nkhotakota. Live at <b style="color:#FFD400">kumudzikuwale.com</b></p><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Custom Domain</span><br><a class="btn" href="https://kumudzikuwale.com/" target="_blank" rel="noopener">View Live: kumudzikuwale.com →</a></div>
-        <div class="card"><h3>Enterprise Network & CCTV</h3><p>Network infrastructure and CCTV across company facilities.</p></div>
-        <div class="card"><h3>Tobacco Tracking System</h3><p>Core web application, users across multiple sites.</p></div>
-    </div></section>
+        <div class="card"><span class="badge">FEATURED • 2026</span>
+            <h3 style="margin-top:10px">KKRMS - Kumudzi Kuwale Management System</h3>
+            <p>Full business system: Requisitions, Allowances, Loans, Leave, Approvals, Procurement, Suppliers,
+                Inventory, Projects Register, Project Position, Reports & Analytics with charts, print / PDF / Excel /
+                Word / CSV export, role-based sidebar.</p><span class="tag">ASP.NET Core MVC</span><span
+                    class="tag">C#</span><span class="tag">SQL Server</span><span class="tag">EF Core</span><span
+                    class="tag">Bootstrap</span><span class="tag">Chart.js</span></div>
+        <div class="card"><span class="badge">● LIVE • kumudzikuwale.com</span>
+            <h3 style="margin-top:10px">Kumudzi Kuwale Website</h3>
+            <p>Official solar company website for Kumudzi Kuwale Ltd, Nkhotakota. Live at <b style="color:#FFD400">kumudzikuwale.com</b>
+            </p><span class="tag">HTML</span><span class="tag">CSS</span><span class="tag">Custom Domain</span><br><a
+                    class="btn" href="https://kumudzikuwale.com/" target="_blank" rel="noopener">View Live:
+                kumudzikuwale.com →</a></div>
+        <div class="card"><h3>Enterprise Network & CCTV</h3>
+            <p>Network infrastructure and CCTV across company facilities.</p></div>
+        <div class="card"><h3>Tobacco Tracking System</h3>
+            <p>Core web application, users across multiple sites.</p></div>
+    </div>
+</section>
 
-<section class="wrap" id="contact"><div class="card" style="text-align:center">
-    <h2>Let's Work Together</h2>
-    <p class="sub">Lilongwe / Kasungu, Malawi • johnnkhata@gmail.com<br>+265 991 560 009 • +265 881 560 009</p>
-    <a class="btn" href="https://wa.me/265991560009">WhatsApp Me</a>
-    <a class="btn2" href="mailto:johnnkhata@gmail.com">Send Email</a>
-</div></section>
+<section class="wrap" id="contact">
+    <div class="card" style="text-align:center">
+        <h2>Let's Work Together</h2>
+        <p class="sub">Lilongwe / Kasungu, Malawi • johnnkhata@gmail.com<br>+265 991 560 009 • +265 881 560 009</p>
+        <a class="btn" href="https://wa.me/265991560009">WhatsApp Me</a>
+        <a class="btn2" href="mailto:johnnkhata@gmail.com">Send Email</a>
+    </div>
+</section>
 
 <button id="topBtn" title="Back to top" onclick="window.scrollTo({top:0,behavior:'smooth'})">↑</button>
 <footer>© 2026 John Chizaso Nkhata. ICT Professional & Software Developer, Malawi.</footer>
 
 <script>
-    const items=document.querySelectorAll('section:not(.hero),.card');
-    items.forEach(el=>el.classList.add('reveal'));
-    const obs=new IntersectionObserver(e=>{e.forEach(x=>{if(x.isIntersecting)x.target.classList.add('show')})},{threshold:.1});
-    items.forEach(el=>obs.observe(el));
-    const topBtn=document.getElementById('topBtn');
-    window.addEventListener('scroll',()=>{topBtn.classList.toggle('show',window.scrollY>350);});
+    const items = document.querySelectorAll('section:not(.hero),.card');
+    items.forEach(el => el.classList.add('reveal'));
+    const obs = new IntersectionObserver(e => {
+        e.forEach(x => {
+            if (x.isIntersecting) x.target.classList.add('show')
+        })
+    }, {threshold: .1});
+    items.forEach(el => obs.observe(el));
+    const topBtn = document.getElementById('topBtn');
+    window.addEventListener('scroll', () => {
+        topBtn.classList.toggle('show', window.scrollY > 350);
+    });
 </script>
 </body>
 </html>
